@@ -6,3 +6,5 @@
 /WinkNatural.Model/obj
 /WinkNatural.Services/bin
 /WinkNatural.Services/obj
+config.bat
+node_modules
